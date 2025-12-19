@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Job Applications</title>
+  <link rel="stylesheet" href="view.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="pageTitle"></h1>
+    
+    <div class="stats">
+      <div class="stat-card">
+        <h3 id="totalCount">0</h3>
+        <p>Total Applications</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="thisMonth">0</h3>
+        <p>This Month</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="thisWeek">0</h3>
+        <p>This Week</p>
+      </div>
+    </div>
+    
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search by company, role, or email...">
+      <button id="searchBtn">Search</button>
+      <button id="showAllBtn">Show All</button>
+    </div>
+    
+    <div id="tableContainer"></div>
+  </div>
+  
+  <script src="view.js"></script>
+</body>
+</html>
